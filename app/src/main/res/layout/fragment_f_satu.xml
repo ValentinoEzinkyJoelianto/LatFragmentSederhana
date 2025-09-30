@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#9BC09C"
+    android:padding="16dp"
+    tools:context=".fSatu">
+
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:text="FRAGMENT SATU" />
+
+    <Button
+        android:id="@+id/btnOpenFSatu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text= "OPEN FRAGMENT DUA" />
+
+</LinearLayout>
